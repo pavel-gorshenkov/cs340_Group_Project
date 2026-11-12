@@ -18,7 +18,6 @@ CREATE TABLE Products (
     productID INT AUTO_INCREMENT UNIQUE NOT NULL,
     productName VARCHAR(100) NOT NULL,
     productDescription VARCHAR(255) NOT NULL,
-    totalQuantityOnHand INT NOT NULL DEFAULT 0,
     PRIMARY KEY (productID)
 );
 
@@ -48,7 +47,6 @@ CREATE TABLE HomeLocations (
     productID INT NOT NULL,
     bayID INT NOT NULL,
     shelfQuantity INT NOT NULL DEFAULT 0,
-    positionNumber INT,
     PRIMARY KEY (locationID),
     FOREIGN KEY (productID) REFERENCES Products(productID) ON DELETE CASCADE,
     FOREIGN KEY (bayID) REFERENCES Bays(bayID) ON DELETE CASCADE
@@ -69,10 +67,10 @@ CREATE TABLE OverheadManagement (
 
 ---------- Insert Test Data (Hardware Products)
 
-INSERT INTO Products (productID, productName, productDescription, totalQuantityOnHand) VALUES 
-(1, '8 Gallon Bucket', 'General purpose bucket', 43),
-(2, 'Circular Saw Blades', 'Wood, Metal, 4 inch', 15),
-(3, '1-1/4 inch Valve', '1-1/4 inch Valve', 30);
+INSERT INTO Products (productName, productDescription) VALUES 
+('8 Gallon Bucket', 'General purpose bucket'),
+('Circular Saw Blades', 'Wood, Metal, 4 inch'),
+('1-1/4 inch Valve', '1-1/4 inch Valve');
 
 ------------ Insert Aisles
 
@@ -86,27 +84,29 @@ INSERT INTO Aisles (aisleID, aisleDescription) VALUES
 
 --------------- Insert Bay Data
 
-INSERT INTO Bays (bayID, aisleID) VALUES 
-(2, 17),  -- Bay 2 is in Aisle 17 (Hardware)
-(4, 66),  -- Bay 4 is in Aisle 66 (Hardware)
-(8, 46),  -- Bay 8 is in Aisle 46 (Paint)
-(10, 45), -- Bay 10 is in Aisle 45 (Paint)
-(20, 12), -- Bay 20 is in Aisle 12 (Plumbing)
-(22, 13); -- Bay 22 is in Aisle 13 (Plumbing)
+INSERT INTO Bays (bayNumber, aisleID) VALUES 
+(2, 17),  -- Bay 2 is in Aisle 17 (Hardware) bayID 1
+(4, 66),  -- Bay 4 is in Aisle 66 (Hardware) bayID 2
+(8, 46),  -- Bay 8 is in Aisle 46 (Paint) bayID 3
+(10, 45), -- Bay 10 is in Aisle 45 (Paint) bayID 4
+(20, 12), -- Bay 20 is in Aisle 12 (Plumbing) bayID 5
+(22, 13); -- Bay 22 is in Aisle 13 (Plumbing) bayID 6
 
 ---------- Insert HomeLocation Data
 -- shelfQuantity is calculated as totalQuantityOnHand minus overstockQuantity
-INSERT INTO HomeLocations (productID, bayID, shelfQuantity, positionNumber) VALUES 
-(1, 10, 23, 1), -- Buckets in Aisle 45, Bay 10. (43 total - 20 overstock = 23 on shelf)
-(2, 2, 10, 1),  -- Saw Blades in Aisle 17, Bay 2. (15 total - 5 overstock = 10 on shelf)
-(3, 20, 25, 1); -- Valves in Aisle 12, Bay 20. (30 total - 5 overstock = 25 on shelf)
+INSERT INTO HomeLocations (productID, bayID, shelfQuantity) VALUES 
+(1, 4, 23), -- Buckets in Aisle 45, Bay 10. 
+(2, 1, 10),  -- Saw Blades in Aisle 17, Bay 2. 
+(3, 5, 25), -- Valves in Aisle 12, Bay 20.
+(1, 5, 10); -- NEW Bucket product inserted to showcase product location in multiple
+       	    -- bays and one bay -> many products 
 
 ------------- Test data for Overhead Management
 
 INSERT INTO OverheadManagement (productID, bayID, overstockQuantity) VALUES 
-(1, 10, 20), -- Buckets overstock in Bay 10
-(2, 2, 5),   -- Saw Blades overstock in Bay 2
-(3, 20, 5);  -- Valves overstock in Bay 20
+(1, 4, 20), -- Buckets overstock in Bay 10
+(2, 1, 5),   -- Saw Blades overstock in Bay 2
+(3, 5, 5);  -- Valves overstock in Bay 20
 
 SET FOREIGN_KEY_CHECKS=1;
 COMMIT;

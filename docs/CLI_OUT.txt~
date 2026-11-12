@@ -1,0 +1,188 @@
+pavelgorshenkov@PavelsThinkPad:~/Desktop/OSU/fall_2026/CS340/cs340_project/src$ python3 cli.py
+
+Friendly Hardware Store Database
+1. View all Products
+2. View all Aisles 
+3. View all Bays  
+4. View all HomeLocations
+5. View all OverheadManagement
+6. Insert new Home Location
+7. Update existing Home Location  
+8. Delete Home Location
+0. Exit
+Choose an option: 1
+
+Available Products:
+1: 8 Gallon Bucket
+2: Circular Saw Blades
+3: 1-1/4 inch Valve
+
+Friendly Hardware Store Database
+1. View all Products
+2. View all Aisles 
+3. View all Bays  
+4. View all HomeLocations
+5. View all OverheadManagement
+6. Insert new Home Location
+7. Update existing Home Location  
+8. Delete Home Location
+0. Exit
+Choose an option: 2
+
+Available Aisles:
+12: Plumbing
+13: Plumbing
+17: Hardware
+45: Paint
+46: Paint
+66: Hardware
+
+Friendly Hardware Store Database
+1. View all Products
+2. View all Aisles 
+3. View all Bays  
+4. View all HomeLocations
+5. View all OverheadManagement
+6. Insert new Home Location
+7. Update existing Home Location  
+8. Delete Home Location
+0. Exit
+Choose an option: 3
+
+Available Bays:
+Bay ID - 1: 2
+Bay ID - 2: 4
+Bay ID - 3: 8
+Bay ID - 4: 10
+Bay ID - 5: 20
+Bay ID - 6: 22
+
+Friendly Hardware Store Database
+1. View all Products
+2. View all Aisles 
+3. View all Bays  
+4. View all HomeLocations
+5. View all OverheadManagement
+6. Insert new Home Location
+7. Update existing Home Location  
+8. Delete Home Location
+0. Exit
+Choose an option: 4
+
+Available Home Locations:
+1: 4
+2: 1
+3: 5
+9: 2
+10: 4
+
+Friendly Hardware Store Database
+1. View all Products
+2. View all Aisles 
+3. View all Bays  
+4. View all HomeLocations
+5. View all OverheadManagement
+6. Insert new Home Location
+7. Update existing Home Location  
+8. Delete Home Location
+0. Exit
+Choose an option: 5
+
+Available Overhead Locations:
+1: 4
+2: 1
+3: 5
+
+Friendly Hardware Store Database
+1. View all Products
+2. View all Aisles 
+3. View all Bays  
+4. View all HomeLocations
+5. View all OverheadManagement
+6. Insert new Home Location
+7. Update existing Home Location  
+8. Delete Home Location
+0. Exit
+Choose an option: 6
+Select an existing product ID# to insert into an existing Bay #
+
+Available Products:
+1: 8 Gallon Bucket
+2: Circular Saw Blades
+3: 1-1/4 inch Valve
+productID: 1
+Select an existing bay ID# to insert into an existing Bay #
+
+Available Bays:
+Bay ID - 1: 2
+Bay ID - 2: 4
+Bay ID - 3: 8
+Bay ID - 4: 10
+Bay ID - 5: 20
+Bay ID - 6: 22
+bayID: 2
+Shelf quantity: 30
+
+SUCCESS: 1 row(s) affected.
+
+Friendly Hardware Store Database
+1. View all Products
+2. View all Aisles 
+3. View all Bays  
+4. View all HomeLocations
+5. View all OverheadManagement
+6. Insert new Home Location
+7. Update existing Home Location  
+8. Delete Home Location
+0. Exit
+Choose an option: 7
+
+Available Home Locations:
+1: 4
+2: 1
+3: 5
+9: 2
+10: 4
+11: 2
+location ID of product quantity you wish to update: 1
+productID: 2
+bayID: 3
+New shelf quantity: 40
+
+SUCCESS: 1 row(s) affected.
+
+Friendly Hardware Store Database
+1. View all Products
+2. View all Aisles 
+3. View all Bays  
+4. View all HomeLocations
+5. View all OverheadManagement
+6. Insert new Home Location
+7. Update existing Home Location  
+8. Delete Home Location
+0. Exit
+Choose an option: 8
+
+Available Home Locations:
+1: 3
+2: 1
+3: 5
+9: 2
+10: 4
+11: 2
+locationID to delete: 11
+
+SUCCESS: 1 row(s) affected.
+
+Friendly Hardware Store Database
+1. View all Products
+2. View all Aisles 
+3. View all Bays  
+4. View all HomeLocations
+5. View all OverheadManagement
+6. Insert new Home Location
+7. Update existing Home Location  
+8. Delete Home Location
+0. Exit
+Choose an option: 0
+pavelgorshenkov@PavelsThinkPad:~/Desktop/OSU/fall_2026/CS340/cs340_project/src$

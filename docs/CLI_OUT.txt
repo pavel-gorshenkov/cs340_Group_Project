@@ -1,0 +1,186 @@
+pavelgorshenkov@PavelsThinkPad:~/Desktop/OSU/fall_2026/CS340/cs340_project/src$ python3 cli.py
+
+Friendly Hardware Store Database
+1. View all Products
+2. View all Aisles 
+3. View all Bays  
+4. View all HomeLocations
+5. View all OverheadManagement
+6. Insert new Home Location
+7. Update existing Home Location  
+8. Delete Home Location
+0. Exit
+Choose an option: 1
+
+Available Products:
+1: 8 Gallon Bucket, General purpose bucket
+2: Circular Saw Blades, Wood, Metal, 4 inch
+3: 1-1/4 inch Valve, 1-1/4 inch Valve
+
+Friendly Hardware Store Database
+1. View all Products
+2. View all Aisles 
+3. View all Bays  
+4. View all HomeLocations
+5. View all OverheadManagement
+6. Insert new Home Location
+7. Update existing Home Location  
+8. Delete Home Location
+0. Exit
+Choose an option: 2
+
+Available Aisles:
+12: Plumbing
+13: Plumbing
+17: Hardware
+45: Paint
+46: Paint
+66: Hardware
+
+Friendly Hardware Store Database
+1. View all Products
+2. View all Aisles 
+3. View all Bays  
+4. View all HomeLocations
+5. View all OverheadManagement
+6. Insert new Home Location
+7. Update existing Home Location  
+8. Delete Home Location
+0. Exit
+Choose an option: 3
+
+Available Bays:
+Bay ID - 1: 2, 17
+Bay ID - 2: 4, 66
+Bay ID - 3: 8, 46
+Bay ID - 4: 10, 45
+Bay ID - 5: 20, 12
+Bay ID - 6: 22, 13
+
+Friendly Hardware Store Database
+1. View all Products
+2. View all Aisles 
+3. View all Bays  
+4. View all HomeLocations
+5. View all OverheadManagement
+6. Insert new Home Location
+7. Update existing Home Location  
+8. Delete Home Location
+0. Exit
+Choose an option: 4
+
+Available Home Locations:
+1: 2, 3, 40
+2: 2, 1, 10
+3: 3, 5, 25
+9: 1, 2, 0
+10: 2, 4, 0
+
+Friendly Hardware Store Database
+1. View all Products
+2. View all Aisles 
+3. View all Bays  
+4. View all HomeLocations
+5. View all OverheadManagement
+6. Insert new Home Location
+7. Update existing Home Location  
+8. Delete Home Location
+0. Exit
+Choose an option: 5
+
+Available Overhead Locations:
+1: 1, 4, 20
+2: 2, 1, 5
+3: 3, 5, 5
+
+Friendly Hardware Store Database
+1. View all Products
+2. View all Aisles 
+3. View all Bays  
+4. View all HomeLocations
+5. View all OverheadManagement
+6. Insert new Home Location
+7. Update existing Home Location  
+8. Delete Home Location
+0. Exit
+Choose an option: 6
+Select an existing product ID# to insert into an existing Bay #
+
+Available Products:
+1: 8 Gallon Bucket, General purpose bucket
+2: Circular Saw Blades, Wood, Metal, 4 inch
+3: 1-1/4 inch Valve, 1-1/4 inch Valve
+productID: 1
+Select an existing bay ID# to insert into an existing Bay #
+
+Available Bays:
+Bay ID - 1: 2, 17
+Bay ID - 2: 4, 66
+Bay ID - 3: 8, 46
+Bay ID - 4: 10, 45
+Bay ID - 5: 20, 12
+Bay ID - 6: 22, 13
+bayID: 1
+Shelf quantity: 20
+
+SUCCESS: 1 row(s) affected.
+
+Friendly Hardware Store Database
+1. View all Products
+2. View all Aisles 
+3. View all Bays  
+4. View all HomeLocations
+5. View all OverheadManagement
+6. Insert new Home Location
+7. Update existing Home Location  
+8. Delete Home Location
+0. Exit
+Choose an option: 7
+
+Available Home Locations:
+1: 2, 3, 40
+2: 2, 1, 10
+3: 3, 5, 25
+9: 1, 2, 0
+10: 2, 4, 0
+12: 1, 1, 20
+location ID of product quantity you wish to update: 1
+New shelf quantity: 20
+
+SUCCESS: 1 row(s) affected.
+
+Friendly Hardware Store Database
+1. View all Products
+2. View all Aisles 
+3. View all Bays  
+4. View all HomeLocations
+5. View all OverheadManagement
+6. Insert new Home Location
+7. Update existing Home Location  
+8. Delete Home Location
+0. Exit
+Choose an option: 8
+
+Available Home Locations:
+1: 2, 3, 20
+2: 2, 1, 10
+3: 3, 5, 25
+9: 1, 2, 0
+10: 2, 4, 0
+12: 1, 1, 20
+locationID to delete: 12
+
+SUCCESS: 1 row(s) affected.
+
+Friendly Hardware Store Database
+1. View all Products
+2. View all Aisles 
+3. View all Bays  
+4. View all HomeLocations
+5. View all OverheadManagement
+6. Insert new Home Location
+7. Update existing Home Location  
+8. Delete Home Location
+0. Exit
+Choose an option: 0
+pavelgorshenkov@PavelsThinkPad:~/Desktop/OSU/fall_2026/CS340/cs340_project/src$ 
