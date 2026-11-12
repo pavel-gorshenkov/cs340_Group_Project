@@ -1,5 +1,7 @@
 -- 
 -- READ (SELECT) Queries for all tables
+-- NOTE: Colon : character used to denote user input variables 
+-- Data from the backend injected into the variables denoted by Colon ':'
 -- 
 
 -- View all Products
