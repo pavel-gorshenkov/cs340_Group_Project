@@ -2,7 +2,8 @@
 -- READ (SELECT) Queries for all tables
 -- NOTE: Colon : character used to denote user input variables 
 -- Data from the backend injected into the variables denoted by Colon ':'
--- 
+-- IE: (:productID_input, :bayID_input) is an indicator for a placeholder. This 
+-- placeholder represents dynamically injected user data into the queries.
 
 -- View all Products
 SELECT * FROM Products;

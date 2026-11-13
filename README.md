@@ -4,16 +4,38 @@
 **Date:** November 11, 2026  
 
 ## Project Description 
-The Friendly Neighborhood Hardware Store Management System is a database-driven command-line, client-side application designed to track and manage store product locations and counts. The database management system implements a MariaDB relational database to manage `Products`, `Aisles`, `Bays`, `HomeLocations` (intersection table), and `OverheadManagement` (intersection table). The Python class 'hardware_store'  connects to this database to provide full CRUD (Create, Read, Update, Delete) capabilities for the HomeLocations intersection table - `ONLY`, ensuring users query and inventory management for selling locations, while maintaing databse object integrity and separation of concerns by abstracting away the interface logic in 'cli.py'.
+The Friendly Neighborhood Hardware Store Management System is a database-driven command-line, client-side application designed to track and manage store product locations and counts. The database management system implements a MariaDB relational database to manage `Products`, `Aisles`, `Bays`, `HomeLocations` (intersection table), and `OverheadManagement` (intersection table). The Python class 'hardware_store'  connects to the hardware store database to provide full CRUD (Create, Read, Update, Delete) capabilities for the HomeLocations intersection table - **ONLY**, ensuring users query and inventory management for selling locations, while maintaing databse object integrity and separation of concerns by abstracting away the interface logic in 'cli.py'.
 
 ## Prerequisites & Dependencies 
 To run this application, your environment must have the following installed:
 * **Python 3.x**
 * **MariaDB** (or MySQL) server running locally or remotely.
+
+## Virtual Environment Setup
+Recomended that the developer run the project inside a Python virtual environment to isolate dependencies
+
+1. **Create the virtual environment:**
+ - Navigate to root directory and run 
+ ```bash 
+ python3 -m venv venv
+```
+2. **Activate the virtual environment:**
+  - On Mac/Linux:
+```bash 
+  source venv/bin/activate
+```
+ - On Windows:
+```bash
+  venv\Scripts\activate
+```
+3. Install Requirements:
+
 * **mysql-connector-python**: The official Python driver for MySQL/MariaDB. Install it via pip:
-  ```bash
-  pip install mysql-connector-python
-  ```
+
+```bash
+pip install mysql-connector-python
+```
+
 ## Database Setup
 This project uses MariaDB and requires the hardware store schema/tables to be initialized before running the application.
 1. **Initialize Schema** Log into a local instance of a MariaDB server
@@ -28,10 +50,26 @@ source sql/DML.sql;
 4. **Automated Testing Driver**
 
 Run the following command from the parent directory:
+
+## Configure Environment Variables (.env.example file)
+1. **Locate .env.example file in root directory
+2. **Duplicate file and rename copy to .env
+3. Open the .env file and populate the fields with your MariaDB credentials
+
+```Plaintext
+DB_HOST=localhost
+DB_USER=your_username
+DB_PASSWORD=your_password
+DB_NAME=your_database_name
+```
+
+
+## Run the Application
+
 ```bash
 python3 tests/test_driver.py
 ``` 
- - This script will connect to the database, insert a test record with the required VIEW operations for all data tables, fascilitate CRUD operations ONE intersection table(`HomeLocations`) and print the changed database state to the terminal.
+ - This script will connect to the database, insert a test record with the required VIEW operations for all data tables, facilitate CRUD operations (ONE)intersection table(`HomeLocations`) and print the changed database state to the terminal.
 
 ## Expected Output
 
@@ -40,7 +78,10 @@ python3 tests/test_driver.py
 **VIEW(SELECT)**: Queries across all hardware_store class/module-assisted select operations for tables: Products, Aisles, Bays, HomeLocations and OverheadManagement.
 **CRUD Operations** (HomeLocations only): Create, Read, Update, Delete operations on HomeLocations intersection table.
 
- - Sample run will be documented in docs/CLI_OUT.txt file.
+ - Sample run will be documented in:
+ ``` bash 
+ docs/CLI_OUT.txt file.
+ ```
 
 
 ## Acknowledgments

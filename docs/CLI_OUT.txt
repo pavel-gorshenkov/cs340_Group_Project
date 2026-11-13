@@ -1,0 +1,97 @@
+Starting Database Test Driver
+Success: Connected to MariaDB 'cs340_gorshenp'
+Test 1: Display all tables:
+Products Table:
+
+
+ProductID 1: 8 Gallon Bucket, General purpose bucket
+ProductID 2: Circular Saw Blades, Wood, Metal, 4 inch
+ProductID 3: 1-1/4 inch Valve, 1-1/4 inch Valve
+Aisles Table:
+
+
+AisleID 12: Plumbing
+AisleID 13: Plumbing
+AisleID 17: Hardware
+AisleID 45: Paint
+AisleID 46: Paint
+AisleID 66: Hardware
+Bays Table:
+
+
+BayID 1: Bay Number 2, Aisle Number 17
+BayID 2: Bay Number 4, Aisle Number 66
+BayID 3: Bay Number 8, Aisle Number 46
+BayID 4: Bay Number 10, Aisle Number 45
+BayID 5: Bay Number 20, Aisle Number 12
+BayID 6: Bay Number 22, Aisle Number 13
+HomeLocations Table
+
+
+locationID 1: ProductID2, BayID 3, QTY 20
+locationID 2: ProductID2, BayID 1, QTY 10
+locationID 3: ProductID3, BayID 5, QTY 25
+locationID 9: ProductID1, BayID 2, QTY 0
+locationID 10: ProductID2, BayID 4, QTY 0
+locationID 13: ProductID1, BayID 1, QTY 30
+locationID 14: ProductID1, BayID 1, QTY 30
+locationID 15: ProductID1, BayID 1, QTY 80
+OverHeadManagement Table:
+
+
+OverstockID 1: ProductID 1, bayID 4, QTY 20
+OverstockID 2: ProductID 2, bayID 1, QTY 5
+OverstockID 3: ProductID 3, bayID 5, QTY 5
+
+
+Test 2: Create operation - Insert
+Inserting ProductID '1' into BayID '1' with QTY: 30 ... 
+Successful insertion, 1 row(s) were inserted.
+HomeLocations Table
+
+
+locationID 1: ProductID2, BayID 3, QTY 20
+locationID 2: ProductID2, BayID 1, QTY 10
+locationID 3: ProductID3, BayID 5, QTY 25
+locationID 9: ProductID1, BayID 2, QTY 0
+locationID 10: ProductID2, BayID 4, QTY 0
+locationID 13: ProductID1, BayID 1, QTY 30
+locationID 14: ProductID1, BayID 1, QTY 30
+locationID 15: ProductID1, BayID 1, QTY 80
+locationID 24: ProductID1, BayID 1, QTY 30
+Test 3: Update Operation
+Update locationID 24 shelf quantity to 80
+Success: 1 row(s) updated.
+HomeLocations Table
+
+
+locationID 1: ProductID2, BayID 3, QTY 20
+locationID 2: ProductID2, BayID 1, QTY 10
+locationID 3: ProductID3, BayID 5, QTY 25
+locationID 9: ProductID1, BayID 2, QTY 0
+locationID 10: ProductID2, BayID 4, QTY 0
+locationID 13: ProductID1, BayID 1, QTY 30
+locationID 14: ProductID1, BayID 1, QTY 30
+locationID 15: ProductID1, BayID 1, QTY 80
+locationID 24: ProductID1, BayID 1, QTY 80
+Success: 1 row(s) deleted.
+HomeLocations Table
+
+
+locationID 1: ProductID2, BayID 3, QTY 20
+locationID 2: ProductID2, BayID 1, QTY 10
+locationID 3: ProductID3, BayID 5, QTY 25
+locationID 9: ProductID1, BayID 2, QTY 0
+locationID 10: ProductID2, BayID 4, QTY 0
+locationID 13: ProductID1, BayID 1, QTY 30
+locationID 14: ProductID1, BayID 1, QTY 30
+locationID 15: ProductID1, BayID 1, QTY 80
+
+ Test 5: Testing intentional case failure:
+Inserting a record with non-existent ProductID IE: 6402... 
+Success: The database correctly blocked the faulty data insertion
+Error: 1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`cs340_gorshenp`.`HomeLocations`, CONSTRAINT `HomeLocations_ibfk_1` FOREIGN KEY (`productID`) REFERENCES `Products` (`productID`) ON DELETE CASCADE)
+
+
+End of test driving suite
+Database connection will close
