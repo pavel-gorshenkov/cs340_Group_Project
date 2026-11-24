@@ -4,7 +4,7 @@
 **Date:** November 11, 2026  
 
 ## Project Description 
-The Friendly Neighborhood Hardware Store Management System is a database-driven command-line, client-side application designed to track and manage store product locations and counts. The database management system implements a MariaDB relational database to manage `Products`, `Aisles`, `Bays`, `HomeLocations` (intersection table), and `OverheadManagement` (intersection table). The Python class 'hardware_store'  connects to the hardware store database to provide full CRUD (Create, Read, Update, Delete) capabilities for the HomeLocations intersection table - **ONLY**, ensuring users query and inventory management for selling locations, while maintaing databse object integrity and separation of concerns by abstracting away the interface logic in 'cli.py'.
+The Friendly Neighborhood Hardware Store Management System is a database-driven command-line, client-side application designed to track and manage store product locations and counts. The database management system implements a MariaDB relational database to manage `Products`, `Aisles`, `Bays`, `HomeLocations` (intersection table), and `OverheadManagement` (intersection table). The Python class 'hardware_store'  connects to the hardware store database to provide full CRUD (Create, Read, Update, Delete) capabilities for the HomeLocations intersection table - **ONLY**, ensuring users query and inventory management for selling locations, while maintaining databse object integrity and separation of concerns by abstracting away the interface logic in 'cli.py'.
 
 ## Prerequisites & Dependencies 
 To run this application, your environment must have the following installed:
@@ -12,7 +12,7 @@ To run this application, your environment must have the following installed:
 * **MariaDB** (or MySQL) server running locally or remotely.
 
 ## Virtual Environment Setup
-Recomended that the developer run the project inside a Python virtual environment to isolate dependencies
+Recommended that the developer run the project inside a Python virtual environment to isolate dependencies
 
 1. **Create the virtual environment:**
  - Navigate to root directory and run 
@@ -30,11 +30,12 @@ Recomended that the developer run the project inside a Python virtual environmen
 ```
 3. Install Requirements:
 
-* **mysql-connector-python**: The official Python driver for MySQL/MariaDB. Install it via pip:
+ - This project relies on mysql-connector-python, and python-dotenv for database connection and variable management(database credentials). Install both by running the bash command:
 
-```bash
-pip install mysql-connector-python
-```
+ ```bash
+ pip install -r requirements.txt
+ ```
+
 
 ## Database Setup
 This project uses MariaDB and requires the hardware store schema/tables to be initialized before running the application.
@@ -45,15 +46,15 @@ This project uses MariaDB and requires the hardware store schema/tables to be in
 source sql/DDL.sql;
 source sql/DML.sql;
 ```
-3. **Reminder to install required Python connector** 
+3. **Reminder to install required Python connector(If you haven't already)** 
 
 4. **Automated Testing Driver**
 
 Run the following command from the parent directory:
 
 ## Configure Environment Variables (.env.example file)
-1. **Locate .env.example file in root directory
-2. **Duplicate file and rename copy to .env
+1. **Locate .env.example file in root directory**
+2. **Duplicate file and rename copy to .env**
 3. Open the .env file and populate the fields with your MariaDB credentials
 
 ```Plaintext
@@ -69,7 +70,7 @@ DB_NAME=your_database_name
 ```bash
 python3 tests/test_driver.py
 ``` 
- - This script will connect to the database, insert a test record with the required VIEW operations for all data tables, facilitate CRUD operations (ONE)intersection table(`HomeLocations`) and print the changed database state to the terminal.
+ - This script will connect to the database, insert a test record with the required VIEW operations for all data tables, facilitate CRUD operations (ONE) intersection table(`HomeLocations`) and print the changed database state to the terminal.
 
 ## Expected Output
 
