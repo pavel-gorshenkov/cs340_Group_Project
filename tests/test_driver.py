@@ -20,6 +20,7 @@ def display_products(hrdwr):
 
 def display_aisles(hrdwr):
     aisles = hrdwr.get_all_aisles()
+    print("\n")
     print("Aisles Table:")
     print("\n")
 
@@ -28,6 +29,7 @@ def display_aisles(hrdwr):
 
 def display_bays(hrdwr):
     bays = hrdwr.get_all_bays()
+    print("\n")
     print("Bays Table:")
     print("\n")
     for bay in bays:
@@ -35,6 +37,7 @@ def display_bays(hrdwr):
 
 def display_overhead(hrdwr):
     overhead_loc = hrdwr.get_all_overhead()
+    print("\n")
     print("OverHeadManagement Table:")
     print("\n")
 
@@ -44,6 +47,7 @@ def display_overhead(hrdwr):
 
 def display_homes(hrdwr):
     homes = hrdwr.get_all_homes()
+    print("\n")
     print("HomeLocations Table")
     print("\n")
 
@@ -76,6 +80,7 @@ def run_automated_tests():
         # TEST 1: VIEW (SELECT) ALL TABLES
         # --
         print("Test 1: Display all tables:")
+        print("\n")
         display_products(hrdwr)
         display_aisles(hrdwr)
         display_bays(hrdwr)
@@ -112,7 +117,7 @@ def run_automated_tests():
         # --
         # TEST 3: Update (UPDATE)
         # -- 
-
+        print("\n")
         print("Test 3: Update Operation")
         print(f"Update locationID {location_id_number} shelf quantity to 80")
 
@@ -132,7 +137,8 @@ def run_automated_tests():
         # -- 
         # Test 4: Delete Operation
         # --
-
+        print("\n")
+        print("Test 4: Delete Operation")
         delete_row_count = hrdwr.delete_home(location_id_number)
 
         if delete_row_count > 0:

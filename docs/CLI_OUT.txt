@@ -1,12 +1,16 @@
 Starting Database Test Driver
 Success: Connected to MariaDB 'cs340_gorshenp'
 Test 1: Display all tables:
+
+
 Products Table:
 
 
 ProductID 1: 8 Gallon Bucket, General purpose bucket
 ProductID 2: Circular Saw Blades, Wood, Metal, 4 inch
 ProductID 3: 1-1/4 inch Valve, 1-1/4 inch Valve
+
+
 Aisles Table:
 
 
@@ -16,6 +20,8 @@ AisleID 17: Hardware
 AisleID 45: Paint
 AisleID 46: Paint
 AisleID 66: Hardware
+
+
 Bays Table:
 
 
@@ -25,17 +31,17 @@ BayID 3: Bay Number 8, Aisle Number 46
 BayID 4: Bay Number 10, Aisle Number 45
 BayID 5: Bay Number 20, Aisle Number 12
 BayID 6: Bay Number 22, Aisle Number 13
+
+
 HomeLocations Table
 
 
-locationID 1: ProductID2, BayID 3, QTY 20
+locationID 1: ProductID1, BayID 4, QTY 23
 locationID 2: ProductID2, BayID 1, QTY 10
 locationID 3: ProductID3, BayID 5, QTY 25
-locationID 9: ProductID1, BayID 2, QTY 0
-locationID 10: ProductID2, BayID 4, QTY 0
-locationID 13: ProductID1, BayID 1, QTY 30
-locationID 14: ProductID1, BayID 1, QTY 30
-locationID 15: ProductID1, BayID 1, QTY 80
+locationID 4: ProductID1, BayID 5, QTY 10
+
+
 OverHeadManagement Table:
 
 
@@ -47,45 +53,44 @@ OverstockID 3: ProductID 3, bayID 5, QTY 5
 Test 2: Create operation - Insert
 Inserting ProductID '1' into BayID '1' with QTY: 30 ... 
 Successful insertion, 1 row(s) were inserted.
+
+
 HomeLocations Table
 
 
-locationID 1: ProductID2, BayID 3, QTY 20
+locationID 1: ProductID1, BayID 4, QTY 23
 locationID 2: ProductID2, BayID 1, QTY 10
 locationID 3: ProductID3, BayID 5, QTY 25
-locationID 9: ProductID1, BayID 2, QTY 0
-locationID 10: ProductID2, BayID 4, QTY 0
-locationID 13: ProductID1, BayID 1, QTY 30
-locationID 14: ProductID1, BayID 1, QTY 30
-locationID 15: ProductID1, BayID 1, QTY 80
-locationID 24: ProductID1, BayID 1, QTY 30
+locationID 4: ProductID1, BayID 5, QTY 10
+locationID 23: ProductID1, BayID 1, QTY 30
+
+
 Test 3: Update Operation
-Update locationID 24 shelf quantity to 80
+Update locationID 23 shelf quantity to 80
 Success: 1 row(s) updated.
+
+
 HomeLocations Table
 
 
-locationID 1: ProductID2, BayID 3, QTY 20
+locationID 1: ProductID1, BayID 4, QTY 23
 locationID 2: ProductID2, BayID 1, QTY 10
 locationID 3: ProductID3, BayID 5, QTY 25
-locationID 9: ProductID1, BayID 2, QTY 0
-locationID 10: ProductID2, BayID 4, QTY 0
-locationID 13: ProductID1, BayID 1, QTY 30
-locationID 14: ProductID1, BayID 1, QTY 30
-locationID 15: ProductID1, BayID 1, QTY 80
-locationID 24: ProductID1, BayID 1, QTY 80
+locationID 4: ProductID1, BayID 5, QTY 10
+locationID 23: ProductID1, BayID 1, QTY 80
+
+
+Test 4: Delete Operation
 Success: 1 row(s) deleted.
+
+
 HomeLocations Table
 
 
-locationID 1: ProductID2, BayID 3, QTY 20
+locationID 1: ProductID1, BayID 4, QTY 23
 locationID 2: ProductID2, BayID 1, QTY 10
 locationID 3: ProductID3, BayID 5, QTY 25
-locationID 9: ProductID1, BayID 2, QTY 0
-locationID 10: ProductID2, BayID 4, QTY 0
-locationID 13: ProductID1, BayID 1, QTY 30
-locationID 14: ProductID1, BayID 1, QTY 30
-locationID 15: ProductID1, BayID 1, QTY 80
+locationID 4: ProductID1, BayID 5, QTY 10
 
  Test 5: Testing intentional case failure:
 Inserting a record with non-existent ProductID IE: 6402... 
